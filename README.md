@@ -11,9 +11,10 @@ O objetivo é demonstrar a construção de uma plataforma de dados completa, des
 ## Roadmap
 
 - [x] Planejamento
-- [ ] Infraestrutura
-- [ ] PostgreSQL
-- [ ] Ingestão
+- [x] Infraestrutura
+- [x] PostgreSQL
+- [x] Minio
+- [x] Ingestão
 - [ ] Bronze
 - [ ] Silver
 - [ ] Gold
