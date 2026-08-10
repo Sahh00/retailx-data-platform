@@ -26,3 +26,4 @@ metastore_db/
 htmlcov/
 .ipynb_checkpoints/
 docker-data/
+datasets/bases/

@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+.github
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Dados locais
+data/
+datasets/
+*.csv
+*.parquet
+*.json
+
+# Airflow
+airflow/logs/
+airflow/.venv/
+
+# Documentação
+README.md
+architecture.md
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
